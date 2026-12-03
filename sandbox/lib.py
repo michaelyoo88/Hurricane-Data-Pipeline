@@ -173,7 +173,8 @@ def fit_tweedie(X1, y, w, pen, power=POWER, iters=100):
 
 # ---------------------------------------------------------------- models
 def two_part(df, fit, target, features=BASE, alpha=1.0, rows=None, suspect_wind=None, storm_penalty=None,
-             exposure="bldg_value", cap=1.0, details=False, zero_features=None, exclude=None):
+             exposure="bldg_value", cap=1.0, details=False, zero_features=None, exclude=None, beta=1.0,
+             size_only=None):
     """chance of any damage (logistic) x size if damaged (gamma on damage / exposure).
 
     alpha          weight of a damaged row in the size model = exposure / (its storm's exposure)^alpha
@@ -186,6 +187,10 @@ def two_part(df, fit, target, features=BASE, alpha=1.0, rows=None, suspect_wind=
     zero_features  features set to 0 when PREDICTING (fitted as usual), e.g. predict every year at the
                    2000s reporting level
     exclude        optional mask of rows left out of FITTING (still predicted), e.g. suspicious zeros
+    beta           (round 11) within-storm weight = exposure^beta / (sum over the storm of exposure^beta)^alpha;
+                   1 = unchanged (rows count by exposure), 0 = every damaged county in a storm counts the same
+    size_only      (round 11) features used in the size model but NOT in the chance model (e.g. county population:
+                   lets it change the share lost without learning that small counties report damage less often)
     """
     e = df[exposure].to_numpy(float)
     usable = e > 0 if rows is None else (e > 0) & rows
@@ -203,11 +208,16 @@ def two_part(df, fit, target, features=BASE, alpha=1.0, rows=None, suspect_wind=
     pen = np.r_[0.0, np.ones(len(features))]
 
     fit_chance = fit if suspect_wind is None else fit & ~((df.wind_ms.to_numpy() >= suspect_wind) & (ratio == 0))
-    b_chance = fit_logistic(X1[fit_chance], (ratio[fit_chance] > 0).astype(float), pen)
+    keep = np.ones(X1.shape[1], bool)
+    for f_ in (size_only or []):
+        keep[1 + list(features).index(f_)] = False
+    b_chance = np.zeros(X1.shape[1])
+    b_chance[keep] = fit_logistic(X1[fit_chance][:, keep], (ratio[fit_chance] > 0).astype(float), pen[keep])
 
     pos = fit & (ratio > 0)
     storm = df.storm_id.to_numpy()[pos]
-    w = e[pos] / pd.Series(e[pos]).groupby(storm).transform("sum").to_numpy() ** alpha
+    eb = e[pos] ** beta
+    w = eb / pd.Series(eb).groupby(storm).transform("sum").to_numpy() ** alpha
     if storm_penalty is None:
         b_size, smear = fit_gamma(X1[pos], ratio[pos], w, pen), 1.0
     else:

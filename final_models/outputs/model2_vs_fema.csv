@@ -1,0 +1,40 @@
+model,model_label,category,FEMA compared,by,group,ours $M/yr,FEMA $M/yr,ours / FEMA
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,all,all,9420.6184,10993.1226,0.857
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,region,Carolinas: SC-NC,499.6406,2165.0721,0.2308
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,region,Florida,5205.4769,3794.6148,1.3718
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,region,Georgia,729.3985,442.6574,1.6478
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,region,Gulf: MS-AL,523.4247,666.5851,0.7852
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,region,Gulf: TX-LA,2071.3013,2537.6263,0.8162
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,region,Inland / other,26.2089,26.0548,1.0059
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,region,Mid-Atlantic: VA-NY,316.73,880.4461,0.3597
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,region,New England,48.4375,480.0662,0.1009
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,county size,10-50k,1752.3205,1166.487,1.5022
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,county size,250k+,5057.8515,6507.8196,0.7772
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,county size,50-250k,2451.7484,3255.5186,0.7531
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,hurricane,county size,<10k,158.6981,63.2972,2.5072
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,all,all,831.2874,442.9595,1.8767
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,region,Carolinas: SC-NC,74.2526,131.4796,0.5647
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,region,Florida,409.6184,96.1024,4.2623
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,region,Georgia,200.0774,41.9467,4.7698
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,region,Gulf: MS-AL,69.891,33.1755,2.1067
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,region,Gulf: TX-LA,61.6105,41.3483,1.49
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,region,Inland / other,12.6665,7.7227,1.6402
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,region,Mid-Atlantic: VA-NY,3.1341,77.7729,0.0403
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,region,New England,0.0369,13.4114,0.0027
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,county size,10-50k,506.6408,156.7436,3.2323
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,county size,250k+,102.1161,122.8586,0.8312
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,county size,50-250k,102.9606,141.5231,0.7275
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,hurricane,county size,<10k,119.5698,21.8342,5.4763
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,all,all,443.645,653.3416,0.679
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,region,Carolinas: SC-NC,20.9087,115.7157,0.1807
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,region,Florida,243.9392,263.8998,0.9244
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,region,Georgia,18.6349,24.8402,0.7502
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,region,Gulf: MS-AL,22.6466,40.9055,0.5536
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,region,Gulf: TX-LA,110.6425,161.2991,0.6859
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,region,Inland / other,3.1972,0.7366,4.3407
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,region,Mid-Atlantic: VA-NY,20.7745,30.6316,0.6782
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,region,New England,2.9014,15.313,0.1895
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,county size,10-50k,40.4262,46.9075,0.8618
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,county size,250k+,322.4503,425.9048,0.7571
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,county size,50-250k,78.5326,178.2524,0.4406
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,hurricane,county size,<10k,2.2359,2.2769,0.982

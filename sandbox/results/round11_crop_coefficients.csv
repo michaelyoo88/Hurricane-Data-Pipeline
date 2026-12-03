@@ -1,0 +1,15 @@
+feature,chance,size
+intercept,-3.9026,-6.8087
+wind_cap55,1.4739,0.9837
+wind_excess_cap55,-0.3908,-0.1955
+coastal_x_wind_cap55,-0.104,-0.0883
+log_wind_exposure,0.1548,0.1834
+log_dist_km,-0.0502,-0.0205
+coastal,-0.1192,0.0719
+pop_lat,-0.2048,-0.4149
+late,0.1601,0.2071
+log_h100,-0.1392,0.0103
+log_fwd_speed,-0.1156,0.0863
+forest_share,-0.1482,0.3241
+crop_share,0.2579,0.286
+log_pop,0.0,-0.3179

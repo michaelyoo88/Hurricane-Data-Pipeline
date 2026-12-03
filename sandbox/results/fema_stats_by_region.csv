@@ -1,0 +1,22 @@
+category,region,ours_M,fema_M,ratio
+property,Florida,7098.783,3747.949,1.894
+property,Gulf: MS-AL,553.484,658.388,0.841
+property,Gulf: TX-LA,3007.871,2506.419,1.2
+property,Inland / other,59.866,25.734,2.326
+property,Mid-Atlantic: VA-NY,529.413,869.618,0.609
+property,New England,70.592,474.162,0.149
+property,Southeast Atlantic: GA-SC-NC,954.293,2575.66,0.371
+crop,Florida,605.724,94.921,6.381
+crop,Gulf: MS-AL,55.4,32.767,1.691
+crop,Gulf: TX-LA,82.206,40.84,2.013
+crop,Inland / other,3.26,7.628,0.427
+crop,Mid-Atlantic: VA-NY,9.58,76.816,0.125
+crop,New England,0.303,13.246,0.023
+crop,Southeast Atlantic: GA-SC-NC,213.905,171.294,1.249
+people,Florida,159.917,260.654,0.614
+people,Gulf: MS-AL,28.056,40.402,0.694
+people,Gulf: TX-LA,103.624,159.315,0.65
+people,Inland / other,56.524,0.728,77.694
+people,Mid-Atlantic: VA-NY,210.915,30.255,6.971
+people,New England,53.322,15.125,3.525
+people,Southeast Atlantic: GA-SC-NC,95.477,138.827,0.688

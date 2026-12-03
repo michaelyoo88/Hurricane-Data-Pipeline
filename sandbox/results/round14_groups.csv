@@ -1,0 +1,33 @@
+grouping,group,counties,property GLM / FEMA,property wind GLM / FEMA,property table / FEMA,recorded wind / FEMA,crop GLM / FEMA,crop table / FEMA,recorded crop / FEMA,FEMA ag $M/yr,FEMA bldg $M/yr
+population quintile,Q1 smallest,622,1.514,1.067,0.981,6.729,3.785,1.476,5.766,13.776,47.071
+population quintile,Q2,622,0.865,0.594,0.883,1.165,2.992,1.702,3.496,51.0,287.927
+population quintile,Q3,621,1.128,0.797,1.001,1.511,2.537,1.609,2.264,73.498,485.001
+population quintile,Q4,622,1.019,0.746,0.862,1.023,1.546,1.329,1.217,117.263,1340.299
+population quintile,Q5 largest,622,1.401,0.968,1.415,0.739,1.167,1.056,1.109,181.976,8697.633
+density (people / sq mi),100-500,597,1.471,1.004,1.118,0.792,0.939,1.057,1.137,136.93,5427.855
+density (people / sq mi),25-100,1171,1.035,0.781,0.903,1.039,2.448,1.53,1.859,188.332,1507.052
+density (people / sq mi),500+,243,1.201,0.833,1.85,0.645,0.947,0.987,1.186,67.533,3494.49
+density (people / sq mi),<25,1098,1.579,1.139,0.82,2.496,2.937,1.655,4.085,44.718,428.535
+coastal x size,coastal 50k+,267,1.407,0.97,1.355,0.749,1.089,1.113,1.193,140.677,8577.134
+coastal x size,coastal <50k,157,1.164,0.745,0.964,1.916,1.507,1.379,2.245,61.536,725.469
+coastal x size,inland 50k+,735,1.017,0.754,1.329,0.666,0.996,1.078,0.95,120.453,1066.136
+coastal x size,inland <50k,1950,0.863,0.737,1.037,1.349,3.649,1.759,3.032,114.846,489.192
+region (Georgia split out),Carolinas: SC-NC,146,0.398,0.291,0.784,0.078,0.465,1.086,0.665,129.863,2138.446
+region (Georgia split out),Florida,67,2.339,1.616,1.535,0.965,3.985,1.638,2.759,94.921,3747.949
+region (Georgia split out),Georgia,159,0.531,0.403,0.813,0.341,4.46,1.536,5.131,41.431,437.214
+region (Georgia split out),Gulf: MS-AL,149,1.062,0.812,1.432,1.683,1.354,2.288,3.098,32.767,658.388
+region (Georgia split out),Gulf: TX-LA,318,1.316,0.916,1.078,1.522,2.28,1.408,2.345,40.84,2506.419
+region (Georgia split out),Inland / other,1891,2.846,1.61,7.383,0.437,1.437,3.588,0.343,7.628,25.734
+region (Georgia split out),Mid-Atlantic: VA-NY,311,0.512,0.307,2.239,0.358,0.167,0.616,0.085,76.816,869.618
+region (Georgia split out),New England,68,0.114,0.059,1.419,0.018,0.021,0.457,0.1,13.246,474.162
+state (top 10 by FEMA hurricane EAL),AL,67,1.176,0.933,1.412,0.623,1.517,2.859,0.403,15.108,408.833
+state (top 10 by FEMA hurricane EAL),FL,67,2.339,1.616,1.535,0.965,3.985,1.638,2.759,94.921,3747.949
+state (top 10 by FEMA hurricane EAL),GA,159,0.531,0.403,0.813,0.341,4.46,1.536,5.131,41.431,437.214
+state (top 10 by FEMA hurricane EAL),LA,64,1.298,0.862,0.82,1.779,4.057,2.421,3.809,14.258,1393.006
+state (top 10 by FEMA hurricane EAL),MS,82,0.877,0.613,1.466,3.42,1.214,1.8,5.405,17.659,249.554
+state (top 10 by FEMA hurricane EAL),NC,100,0.454,0.325,0.927,0.131,0.457,1.068,0.679,108.914,1078.083
+state (top 10 by FEMA hurricane EAL),NY,62,0.32,0.167,3.61,0.008,0.051,0.852,0.04,6.12,217.354
+state (top 10 by FEMA hurricane EAL),SC,46,0.341,0.256,0.639,0.024,0.507,1.177,0.596,20.949,1060.364
+state (top 10 by FEMA hurricane EAL),TX,254,1.339,0.984,1.402,1.199,1.326,0.865,1.559,26.582,1113.413
+state (top 10 by FEMA hurricane EAL),VA,133,0.551,0.298,1.328,0.28,0.33,0.656,0.336,15.331,181.94
+state (top 10 by FEMA hurricane EAL),other,2075,0.415,0.254,1.838,0.287,0.245,0.859,0.067,76.24,970.221

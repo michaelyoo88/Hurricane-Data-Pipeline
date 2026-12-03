@@ -1,0 +1,118 @@
+model,category,FEMA compared,by,group,ours $M/yr,FEMA $M/yr,ours / FEMA
+1. Naive baseline (average 2000-19),property,hurricane,all,all,8978.5196,10993.1226,0.8167
+1. Naive baseline (average 2000-19),property,hurricane,region,Carolinas: SC-NC,192.6154,2165.0721,0.089
+1. Naive baseline (average 2000-19),property,hurricane,region,Florida,3627.537,3794.6148,0.956
+1. Naive baseline (average 2000-19),property,hurricane,region,Georgia,100.7565,442.6574,0.2276
+1. Naive baseline (average 2000-19),property,hurricane,region,Gulf: MS-AL,1441.7764,666.5851,2.1629
+1. Naive baseline (average 2000-19),property,hurricane,region,Gulf: TX-LA,3473.5812,2537.6263,1.3688
+1. Naive baseline (average 2000-19),property,hurricane,region,Inland / other,6.0679,26.0548,0.2329
+1. Naive baseline (average 2000-19),property,hurricane,region,Mid-Atlantic: VA-NY,129.4816,880.4461,0.1471
+1. Naive baseline (average 2000-19),property,hurricane,region,New England,6.7035,480.0662,0.014
+1. Naive baseline (average 2000-19),property,hurricane,county size,10-50k,1475.0347,1166.487,1.2645
+1. Naive baseline (average 2000-19),property,hurricane,county size,250k+,4842.8285,6507.8196,0.7442
+1. Naive baseline (average 2000-19),property,hurricane,county size,50-250k,2363.2755,3255.5186,0.7259
+1. Naive baseline (average 2000-19),property,hurricane,county size,<10k,297.3809,63.2972,4.6982
+2. FEMA-like model,property,hurricane,all,all,10048.2154,10993.1226,0.914
+2. FEMA-like model,property,hurricane,region,Carolinas: SC-NC,476.6804,2165.0721,0.2202
+2. FEMA-like model,property,hurricane,region,Florida,5531.4584,3794.6148,1.4577
+2. FEMA-like model,property,hurricane,region,Georgia,892.1047,442.6574,2.0153
+2. FEMA-like model,property,hurricane,region,Gulf: MS-AL,572.6092,666.5851,0.859
+2. FEMA-like model,property,hurricane,region,Gulf: TX-LA,2203.0367,2537.6263,0.8681
+2. FEMA-like model,property,hurricane,region,Inland / other,25.3444,26.0548,0.9727
+2. FEMA-like model,property,hurricane,region,Mid-Atlantic: VA-NY,299.2075,880.4461,0.3398
+2. FEMA-like model,property,hurricane,region,New England,47.7741,480.0662,0.0995
+2. FEMA-like model,property,hurricane,county size,10-50k,1989.5376,1166.487,1.7056
+2. FEMA-like model,property,hurricane,county size,250k+,5201.7178,6507.8196,0.7993
+2. FEMA-like model,property,hurricane,county size,50-250k,2678.7796,3255.5186,0.8228
+2. FEMA-like model,property,hurricane,county size,<10k,178.1804,63.2972,2.815
+3. Best overall (wind + surge),property,hurricane + coastal flooding,all,all,19447.1231,11883.0298,1.6365
+3. Best overall (wind + surge),property,hurricane + coastal flooding,region,Carolinas: SC-NC,855.8123,2243.5893,0.3814
+3. Best overall (wind + surge),property,hurricane + coastal flooding,region,Florida,12147.9416,3963.532,3.0649
+3. Best overall (wind + surge),property,hurricane + coastal flooding,region,Georgia,202.3909,459.8107,0.4402
+3. Best overall (wind + surge),property,hurricane + coastal flooding,region,Gulf: MS-AL,919.8205,686.0476,1.3408
+3. Best overall (wind + surge),property,hurricane + coastal flooding,region,Gulf: TX-LA,4724.15,2615.4195,1.8063
+3. Best overall (wind + surge),property,hurricane + coastal flooding,region,Inland / other,36.1385,149.9801,0.241
+3. Best overall (wind + surge),property,hurricane + coastal flooding,region,Mid-Atlantic: VA-NY,497.7458,1163.9392,0.4276
+3. Best overall (wind + surge),property,hurricane + coastal flooding,region,New England,63.1234,600.7113,0.1051
+3. Best overall (wind + surge),property,hurricane + coastal flooding,county size,10-50k,1733.5784,1252.6388,1.3839
+3. Best overall (wind + surge),property,hurricane + coastal flooding,county size,250k+,12560.6258,7058.309,1.7796
+3. Best overall (wind + surge),property,hurricane + coastal flooding,county size,50-250k,5015.7813,3500.6267,1.4328
+3. Best overall (wind + surge),property,hurricane + coastal flooding,county size,<10k,137.1377,71.4552,1.9192
+1. Naive baseline (average 2000-19),crop,hurricane,all,all,585.7428,442.9595,1.3223
+1. Naive baseline (average 2000-19),crop,hurricane,region,Carolinas: SC-NC,24.0793,131.4796,0.1831
+1. Naive baseline (average 2000-19),crop,hurricane,region,Florida,186.6421,96.1024,1.9421
+1. Naive baseline (average 2000-19),crop,hurricane,region,Georgia,169.2347,41.9467,4.0345
+1. Naive baseline (average 2000-19),crop,hurricane,region,Gulf: MS-AL,139.8227,33.1755,4.2146
+1. Naive baseline (average 2000-19),crop,hurricane,region,Gulf: TX-LA,60.2327,41.3483,1.4567
+1. Naive baseline (average 2000-19),crop,hurricane,region,Inland / other,0.6534,7.7227,0.0846
+1. Naive baseline (average 2000-19),crop,hurricane,region,Mid-Atlantic: VA-NY,5.0778,77.7729,0.0653
+1. Naive baseline (average 2000-19),crop,hurricane,region,New England,0.0,13.4114,0.0
+1. Naive baseline (average 2000-19),crop,hurricane,county size,10-50k,275.348,156.7436,1.7567
+1. Naive baseline (average 2000-19),crop,hurricane,county size,250k+,80.8756,122.8586,0.6583
+1. Naive baseline (average 2000-19),crop,hurricane,county size,50-250k,108.7876,141.5231,0.7687
+1. Naive baseline (average 2000-19),crop,hurricane,county size,<10k,120.7315,21.8342,5.5295
+2. FEMA-like model,crop,hurricane,all,all,802.1596,442.9595,1.8109
+2. FEMA-like model,crop,hurricane,region,Carolinas: SC-NC,70.836,131.4796,0.5388
+2. FEMA-like model,crop,hurricane,region,Florida,400.1611,96.1024,4.1639
+2. FEMA-like model,crop,hurricane,region,Georgia,192.7024,41.9467,4.594
+2. FEMA-like model,crop,hurricane,region,Gulf: MS-AL,65.226,33.1755,1.9661
+2. FEMA-like model,crop,hurricane,region,Gulf: TX-LA,57.8044,41.3483,1.398
+2. FEMA-like model,crop,hurricane,region,Inland / other,12.8088,7.7227,1.6586
+2. FEMA-like model,crop,hurricane,region,Mid-Atlantic: VA-NY,2.5912,77.7729,0.0333
+2. FEMA-like model,crop,hurricane,region,New England,0.0298,13.4114,0.0022
+2. FEMA-like model,crop,hurricane,county size,10-50k,486.3383,156.7436,3.1028
+2. FEMA-like model,crop,hurricane,county size,250k+,101.7155,122.8586,0.8279
+2. FEMA-like model,crop,hurricane,county size,50-250k,99.9888,141.5231,0.7065
+2. FEMA-like model,crop,hurricane,county size,<10k,114.117,21.8342,5.2265
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,all,all,942.9727,442.9595,2.1288
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,region,Carolinas: SC-NC,33.2621,131.4796,0.253
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,region,Florida,475.5181,96.1024,4.948
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,region,Georgia,330.7676,41.9467,7.8854
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,region,Gulf: MS-AL,39.9927,33.1755,1.2055
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,region,Gulf: TX-LA,51.4151,41.3483,1.2435
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,region,Inland / other,4.5812,7.7227,0.5932
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,region,Mid-Atlantic: VA-NY,7.2898,77.7729,0.0937
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,region,New England,0.146,13.4114,0.0109
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,county size,10-50k,633.0524,156.7436,4.0388
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,county size,250k+,68.6475,122.8586,0.5588
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,county size,50-250k,116.911,141.5231,0.8261
+3. Best overall (wind + surge),crop,hurricane + coastal flooding,county size,<10k,124.3617,21.8342,5.6957
+1. Naive baseline (average 2000-19),people,hurricane,all,all,736.4986,653.3416,1.1273
+1. Naive baseline (average 2000-19),people,hurricane,region,Carolinas: SC-NC,8.9871,115.7157,0.0777
+1. Naive baseline (average 2000-19),people,hurricane,region,Florida,112.2465,263.8998,0.4253
+1. Naive baseline (average 2000-19),people,hurricane,region,Georgia,5.5712,24.8402,0.2243
+1. Naive baseline (average 2000-19),people,hurricane,region,Gulf: MS-AL,133.9127,40.9055,3.2737
+1. Naive baseline (average 2000-19),people,hurricane,region,Gulf: TX-LA,444.4141,161.2991,2.7552
+1. Naive baseline (average 2000-19),people,hurricane,region,Inland / other,1.1367,0.7366,1.5432
+1. Naive baseline (average 2000-19),people,hurricane,region,Mid-Atlantic: VA-NY,28.7276,30.6316,0.9378
+1. Naive baseline (average 2000-19),people,hurricane,region,New England,1.5026,15.313,0.0981
+1. Naive baseline (average 2000-19),people,hurricane,county size,10-50k,130.4588,46.9075,2.7812
+1. Naive baseline (average 2000-19),people,hurricane,county size,250k+,405.2409,425.9048,0.9515
+1. Naive baseline (average 2000-19),people,hurricane,county size,50-250k,199.8864,178.2524,1.1214
+1. Naive baseline (average 2000-19),people,hurricane,county size,<10k,0.9124,2.2769,0.4007
+2. FEMA-like model,people,hurricane,all,all,522.4089,653.3416,0.7996
+2. FEMA-like model,people,hurricane,region,Carolinas: SC-NC,21.0346,115.7157,0.1818
+2. FEMA-like model,people,hurricane,region,Florida,291.5516,263.8998,1.1048
+2. FEMA-like model,people,hurricane,region,Georgia,28.3056,24.8402,1.1395
+2. FEMA-like model,people,hurricane,region,Gulf: MS-AL,26.9464,40.9055,0.6587
+2. FEMA-like model,people,hurricane,region,Gulf: TX-LA,127.7905,161.2991,0.7923
+2. FEMA-like model,people,hurricane,region,Inland / other,2.9965,0.7366,4.0682
+2. FEMA-like model,people,hurricane,region,Mid-Atlantic: VA-NY,20.9032,30.6316,0.6824
+2. FEMA-like model,people,hurricane,region,New England,2.8805,15.313,0.1881
+2. FEMA-like model,people,hurricane,county size,10-50k,58.147,46.9075,1.2396
+2. FEMA-like model,people,hurricane,county size,250k+,367.9152,425.9048,0.8638
+2. FEMA-like model,people,hurricane,county size,50-250k,93.2061,178.2524,0.5229
+2. FEMA-like model,people,hurricane,county size,<10k,3.1405,2.2769,1.3793
+3. Best overall (wind + surge),people,hurricane + coastal flooding,all,all,1249.2377,722.7246,1.7285
+3. Best overall (wind + surge),people,hurricane + coastal flooding,region,Carolinas: SC-NC,45.4944,124.3411,0.3659
+3. Best overall (wind + surge),people,hurricane + coastal flooding,region,Florida,565.3547,290.6238,1.9453
+3. Best overall (wind + surge),people,hurricane + coastal flooding,region,Georgia,25.9109,27.8513,0.9303
+3. Best overall (wind + surge),people,hurricane + coastal flooding,region,Gulf: MS-AL,51.1124,43.116,1.1855
+3. Best overall (wind + surge),people,hurricane + coastal flooding,region,Gulf: TX-LA,460.7003,172.5028,2.6707
+3. Best overall (wind + surge),people,hurricane + coastal flooding,region,Inland / other,12.8686,6.5326,1.9699
+3. Best overall (wind + surge),people,hurricane + coastal flooding,region,Mid-Atlantic: VA-NY,76.1711,40.3827,1.8862
+3. Best overall (wind + surge),people,hurricane + coastal flooding,region,New England,11.6254,17.3743,0.6691
+3. Best overall (wind + surge),people,hurricane + coastal flooding,county size,10-50k,77.1151,52.0013,1.4829
+3. Best overall (wind + surge),people,hurricane + coastal flooding,county size,250k+,959.4104,468.3527,2.0485
+3. Best overall (wind + surge),people,hurricane + coastal flooding,county size,50-250k,208.1991,199.3246,1.0445
+3. Best overall (wind + surge),people,hurricane + coastal flooding,county size,<10k,4.5131,3.046,1.4817

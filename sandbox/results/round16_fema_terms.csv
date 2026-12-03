@@ -1,0 +1,79 @@
+category,model,by,group,counties,FEMA EAL $M/yr,ours on FEMA value $M/yr,ours / FEMA,ours on own value / FEMA,FEMA value / our value,recorded (hurricane records) / FEMA
+property,GLM V12,region,Carolinas: SC-NC,146,2138.4464,368.8757,0.1725,0.1874,0.9307,0.0772
+property,GLM V12,region,Florida,67,3747.9494,3738.6654,0.9975,1.0801,0.9308,0.9031
+property,GLM V12,region,Georgia,159,437.2137,116.4237,0.2663,0.2782,0.9445,0.3263
+property,GLM V12,region,Gulf: MS-AL,149,658.3875,335.8901,0.5102,0.5439,0.9651,1.6753
+property,GLM V12,region,Gulf: TX-LA,318,2506.419,1478.2575,0.5898,0.6188,0.9272,1.5211
+property,GLM V12,region,Inland / other,1891,25.7344,23.6249,0.918,0.9491,0.651,0.1917
+property,GLM V12,region,Mid-Atlantic: VA-NY,311,869.6185,163.5031,0.188,0.193,0.9766,0.1049
+property,GLM V12,region,New England,68,474.1624,26.1543,0.0552,0.0562,0.9804,0.0165
+property,GLM V12,county size,10-50k,1390,1152.1418,694.6757,0.6029,0.6273,0.7959,1.4631
+property,GLM V12,county size,250k+,290,6427.7877,3878.5854,0.6034,0.6511,0.7953,0.6398
+property,GLM V12,county size,50-250k,712,3215.4829,1617.7273,0.5031,0.5378,0.8187,0.8017
+property,GLM V12,county size,<10k,717,62.5188,60.4062,0.9662,0.9844,0.4993,5.3724
+property,GLM V12,all,all,3109,10857.9312,6251.3946,0.5757,0.6169,0.7955,0.8024
+property,table,region,Carolinas: SC-NC,146,2138.4464,898.8597,0.4203,0.4565,0.9307,0.0772
+property,table,region,Florida,67,3747.9494,3234.2368,0.8629,0.9266,0.9308,0.9031
+property,table,region,Georgia,159,437.2137,193.0808,0.4416,0.4617,0.9445,0.3263
+property,table,region,Gulf: MS-AL,149,658.3875,563.2332,0.8555,0.8979,0.9651,1.6753
+property,table,region,Gulf: TX-LA,318,2506.419,1359.6292,0.5425,0.576,0.9272,1.5211
+property,table,region,Inland / other,1891,25.7344,55.3047,2.1491,2.2163,0.651,0.1917
+property,table,region,Mid-Atlantic: VA-NY,311,869.6185,617.7873,0.7104,0.7276,0.9766,0.1049
+property,table,region,New England,68,474.1624,287.3119,0.6059,0.6172,0.9804,0.0165
+property,table,county size,10-50k,1390,1152.1418,820.4744,0.7121,0.7392,0.7959,1.4631
+property,table,county size,250k+,290,6427.7877,4815.5439,0.7492,0.7982,0.7953,0.6398
+property,table,county size,50-250k,712,3215.4829,1526.6822,0.4748,0.5094,0.8187,0.8017
+property,table,county size,<10k,717,62.5188,46.7432,0.7477,0.7614,0.4993,5.3724
+property,table,all,all,3109,10857.9312,7209.4437,0.664,0.7062,0.7955,0.8024
+crop,GLM C3,region,Carolinas: SC-NC,146,129.8627,48.5211,0.3736,0.4962,0.8145,0.1828
+crop,GLM C3,region,Florida,67,94.9205,282.2168,2.9732,3.7085,0.8415,2.1404
+crop,GLM C3,region,Georgia,159,41.4309,108.0762,2.6086,2.9663,0.8524,4.5628
+crop,GLM C3,region,Gulf: MS-AL,149,32.7675,39.315,1.1998,1.6382,0.8237,2.9319
+crop,GLM C3,region,Gulf: TX-LA,318,40.8398,30.0473,0.7357,0.974,0.8048,1.2134
+crop,GLM C3,region,Inland / other,1891,7.6278,13.9007,1.8224,1.7679,0.3996,0.0645
+crop,GLM C3,region,Mid-Atlantic: VA-NY,311,76.8164,1.8728,0.0244,0.0283,0.8467,0.0541
+crop,GLM C3,region,New England,68,13.2464,0.0255,0.0019,0.002,0.9045,0.0
+crop,GLM C3,county size,10-50k,1390,154.816,299.338,1.9335,2.42,0.5927,1.8263
+crop,GLM C3,county size,250k+,290,121.3477,88.3016,0.7277,0.8599,0.3981,0.5878
+crop,GLM C3,county size,50-250k,712,139.7827,66.8532,0.4783,0.5843,0.604,0.7067
+crop,GLM C3,county size,<10k,717,21.5657,69.4827,3.2219,4.0718,0.2992,5.2571
+crop,GLM C3,all,all,3109,437.512,523.9755,1.1976,1.4822,0.5068,1.2942
+crop,table,region,Carolinas: SC-NC,146,129.8627,102.3298,0.788,0.9809,0.8145,0.1828
+crop,table,region,Florida,67,94.9205,121.6086,1.2812,1.5091,0.8415,2.1404
+crop,table,region,Georgia,159,41.4309,41.8973,1.0113,1.1682,0.8524,4.5628
+crop,table,region,Gulf: MS-AL,149,32.7675,42.3658,1.2929,1.5953,0.8237,2.9319
+crop,table,region,Gulf: TX-LA,318,40.8398,33.7161,0.8256,1.0528,0.8048,1.2134
+crop,table,region,Inland / other,1891,7.6278,7.9579,1.0433,1.3266,0.3996,0.0645
+crop,table,region,Mid-Atlantic: VA-NY,311,76.8164,20.7393,0.27,0.3174,0.8467,0.0541
+crop,table,region,New England,68,13.2464,4.296,0.3243,0.3472,0.9045,0.0
+crop,table,county size,10-50k,1390,154.816,147.2516,0.9511,1.1732,0.5927,1.8263
+crop,table,county size,250k+,290,121.3477,96.8431,0.7981,0.919,0.3981,0.5878
+crop,table,county size,50-250k,712,139.7827,110.6765,0.7918,0.9877,0.604,0.7067
+crop,table,county size,<10k,717,21.5657,20.1398,0.9339,1.0283,0.2992,5.2571
+crop,table,all,all,3109,437.512,374.9109,0.8569,1.0363,0.5068,1.2942
+people,GLM K12,region,Carolinas: SC-NC,146,114.2927,23.7371,0.2077,0.2243,0.939,0.2124
+people,GLM K12,region,Florida,67,260.6544,152.5335,0.5852,0.6432,0.9244,0.5079
+people,GLM K12,region,Georgia,159,24.5348,17.7067,0.7217,0.7396,0.952,0.9785
+people,GLM K12,region,Gulf: MS-AL,149,40.4024,19.098,0.4727,0.4885,0.9816,2.5967
+people,GLM K12,region,Gulf: TX-LA,318,159.3155,85.4649,0.5365,0.5608,0.9375,2.9184
+people,GLM K12,region,Inland / other,1891,0.7275,6.3523,8.7315,8.8942,0.6728,1.317
+people,GLM K12,region,Mid-Atlantic: VA-NY,311,30.2549,45.9243,1.5179,1.5366,0.9921,0.792
+people,GLM K12,region,New England,68,15.1247,9.0187,0.5963,0.6074,0.9813,0.1936
+people,GLM K12,county size,10-50k,1390,46.3306,36.8443,0.7952,0.8131,0.8314,3.3159
+people,GLM K12,county size,250k+,290,420.6671,249.9601,0.5942,0.6379,0.8151,1.0615
+people,GLM K12,county size,50-250k,712,176.0603,70.9417,0.4029,0.4236,0.831,0.9997
+people,GLM K12,county size,<10k,717,2.2489,2.0893,0.929,0.9291,0.6179,0.9787
+people,GLM K12,all,all,3109,645.3069,359.8354,0.5576,0.593,0.8182,1.2062
+people,table,region,Carolinas: SC-NC,146,114.2927,78.3389,0.6854,0.7525,0.939,0.2124
+people,table,region,Florida,67,260.6544,310.0991,1.1897,1.2921,0.9244,0.5079
+people,table,region,Georgia,159,24.5348,11.0397,0.45,0.4669,0.952,0.9785
+people,table,region,Gulf: MS-AL,149,40.4024,45.7166,1.1315,1.1705,0.9816,2.5967
+people,table,region,Gulf: TX-LA,318,159.3155,274.6362,1.7239,1.7997,0.9375,2.9184
+people,table,region,Inland / other,1891,0.7275,11.6517,16.0157,16.3547,0.6728,1.317
+people,table,region,Mid-Atlantic: VA-NY,311,30.2549,34.4048,1.1372,1.1474,0.9921,0.792
+people,table,region,New England,68,15.1247,16.653,1.101,1.1129,0.9813,0.1936
+people,table,county size,10-50k,1390,46.3306,34.4646,0.7439,0.7553,0.8314,3.3159
+people,table,county size,250k+,290,420.6671,576.5384,1.3705,1.4589,0.8151,1.0615
+people,table,county size,50-250k,712,176.0603,169.5789,0.9632,1.0283,0.831,0.9997
+people,table,county size,<10k,717,2.2489,1.958,0.8706,0.8698,0.6179,0.9787
+people,table,all,all,3109,645.3069,782.5398,1.2127,1.2888,0.8182,1.2062

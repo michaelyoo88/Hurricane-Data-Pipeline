@@ -1,0 +1,40 @@
+model,model_label,category,FEMA compared,by,group,ours $M/yr,FEMA $M/yr,ours / FEMA
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,all,all,19492.8951,11883.0298,1.6404
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,region,Carolinas: SC-NC,861.2671,2243.5893,0.3839
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,region,Florida,12167.0707,3963.532,3.0698
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,region,Georgia,203.4313,459.8107,0.4424
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,region,Gulf: MS-AL,922.3103,686.0476,1.3444
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,region,Gulf: TX-LA,4739.1333,2615.4195,1.812
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,region,Inland / other,36.034,149.9801,0.2403
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,region,Mid-Atlantic: VA-NY,500.5768,1163.9392,0.4301
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,region,New England,63.0716,600.7113,0.105
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,county size,10-50k,1743.2652,1252.6388,1.3917
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,county size,250k+,12578.6047,7058.309,1.7821
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,county size,50-250k,5032.8513,3500.6267,1.4377
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",property,hurricane + coastal flooding,county size,<10k,138.1739,71.4552,1.9337
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,all,all,932.0286,442.9595,2.1041
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,region,Carolinas: SC-NC,37.1133,131.4796,0.2823
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,region,Florida,461.0548,96.1024,4.7975
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,region,Georgia,325.87,41.9467,7.7687
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,region,Gulf: MS-AL,41.8282,33.1755,1.2608
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,region,Gulf: TX-LA,53.1208,41.3483,1.2847
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,region,Inland / other,4.8528,7.7227,0.6284
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,region,Mid-Atlantic: VA-NY,8.0371,77.7729,0.1033
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,region,New England,0.1516,13.4114,0.0113
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,county size,10-50k,625.0934,156.7436,3.988
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,county size,250k+,70.5865,122.8586,0.5745
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,county size,50-250k,112.9749,141.5231,0.7983
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",crop,hurricane + coastal flooding,county size,<10k,123.3739,21.8342,5.6505
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,all,all,1300.8517,722.7246,1.7999
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,region,Carolinas: SC-NC,48.4318,124.3411,0.3895
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,region,Florida,606.2935,290.6238,2.0862
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,region,Georgia,26.1452,27.8513,0.9387
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,region,Gulf: MS-AL,52.5735,43.116,1.2194
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,region,Gulf: TX-LA,465.9332,172.5028,2.701
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,region,Inland / other,12.8802,6.5326,1.9717
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,region,Mid-Atlantic: VA-NY,76.9043,40.3827,1.9044
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,region,New England,11.69,17.3743,0.6728
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,county size,10-50k,78.9113,52.0013,1.5175
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,county size,250k+,1003.8603,468.3527,2.1434
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,county size,50-250k,213.5368,199.3246,1.0713
+Model 3,"Wind + surge GLM (wind + surge records + crop insurance, vs FEMA Hurricane + Coastal Flooding)",people,hurricane + coastal flooding,county size,<10k,4.5433,3.046,1.4916

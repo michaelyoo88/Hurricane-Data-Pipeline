@@ -1,7 +1,7 @@
 # Hurricane Risk by County: Project Overview
 
 BC Data Science Capstone (CSCI4900, Fall 2026). Hurricane part: Michael. Wildfire: Lukas. Dashboard: Nathan.
-Last updated 2026-11-18. For how to run the data pipeline, see `README.md`.
+Last updated 2026-11-25. For how to run the data pipeline, see `README.md`.
 
 ## Goal
 
@@ -123,6 +123,18 @@ Results shift more with which giant storms land in which test group than between
 - Next: split our EAL into FEMA's three factors (exposure, hit rate, share lost per hit) to say which
   factor FEMA gets wrong; compare like for like (our wind part vs FEMA hurricane); try storm pressure and
   housing age; per-county under-reporting score from KNN.
+- Suggestion (2026-11-18): drop counties out of range of past hurricanes (below a wind or distance
+  threshold) from scoring, and test it for training. They are easy true negatives that inflate county metrics:
+  on all 3,109 counties the yes/no step is 87% accurate vs 55% naive, but on the 1,497 counties that felt
+  tropical-storm wind it is 83% vs 84% for always guessing "damage" (recall 95%, precision 86%).
+  Training already uses only storm-county pairs within 500 km; thresholds to test: 17.5 m/s wind, 200-300 km.
+  Tested in round 9 (2026-11-25): training only on in-range or damaged counties does not improve the dollar
+  model (ties; 17.5+ m/s filter clearly worse). Keep training on all pairs within 500 km, but report metrics on
+  pairs within 300 km: D2 0.67 there vs 0.73 on all pairs; county accuracy 84% vs 59% naive (2,382 counties).
+- Round 10 (2026-11-25): standalone dataset `sandbox/data/hurricane_model_dataset.csv` (2,560 counties within
+  500 km / affected, 97,179 pairs, stratified folds). 87 ML configs tuned; best = equal average of tuned LightGBM,
+  XGBoost, hybrid and tree two-part: D2 0.765, county MAE $5.33M, PR-AUC 0.453 (Y4: 0.750 / $6.23M / 0.449;
+  K12: 0.732 / $6.27M / 0.408). A tie with Y4 inside the noise; clearly better than K12 on D2 and PR-AUC.
 
 ## Where things are
 

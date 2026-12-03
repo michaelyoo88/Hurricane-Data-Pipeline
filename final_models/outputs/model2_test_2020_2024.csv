@@ -1,0 +1,4 @@
+model,model_label,category,D2 (pairs),bias,bias TD / TS,bias Cat 1-2,bias Cat 3+,bias <10k,bias 10-50k,bias 50-250k,bias 250k+,Gini (county totals),category factors
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",property,0.7678,1.6707,8.2059,2.8126,1.4737,0.5537,1.8943,1.2889,2.1258,0.9735,"[1.11, 0.7, 0.68]"
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",crop,0.7904,5.1894,35069.9531,3.9361,5.359,4.1495,5.3618,5.7253,5.534,0.9476,"[0.03, 0.28, 0.44]"
+Model 2,"Hurricane GLM (hurricane-filed records, vs FEMA Hurricane)",people,0.5418,1.4369,10.8148,3.0661,1.1433,0.5069,1.2576,1.0168,1.7513,0.882,"[1.0, 1.0, 1.0]"

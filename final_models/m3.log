@@ -1,0 +1,12 @@
+property: done
+crop: done
+people: done
+                         model category  D2 (pairs)  bias  bias TD / TS  bias Cat 1-2  bias Cat 3+  bias <10k  bias 10-50k  bias 50-250k  bias 250k+  Gini (county totals)   category factors
+3. Best overall (wind + surge) property       0.785 3.223         8.807         4.602        3.004      0.612        1.508         2.321       5.626                 0.980 [1.23, 0.88, 0.77]
+3. Best overall (wind + surge)     crop       0.445 2.840         0.486         0.960        3.690      1.818        3.397         2.154       1.634                 0.940 [0.22, 0.57, 0.68]
+3. Best overall (wind + surge)   people       0.480 3.252        24.531         6.253        2.491      0.611        2.000         2.669       4.012                 0.859    [1.0, 1.0, 1.0]
+category                FEMA compared  ours $M/yr  FEMA $M/yr  ours / FEMA
+property hurricane + coastal flooding    19447.12    11883.03         1.64
+    crop hurricane + coastal flooding      942.97      442.96         2.13
+  people hurricane + coastal flooding     1102.18      722.72         1.53
+wrote outputs/model3_test_2020_2024.csv, model3_vs_fema.csv, model3_eal_by_county.csv
