@@ -1,0 +1,7 @@
+category,model,damaged test pairs,Spearman rank corr,typical miss (x),within 3x (%),predicted $ / recorded $
+property,Model 2 stage 2 (gamma GLM),776,0.43352,47.9298,15.46392,1.7026
+property,Baseline: national average share,776,,158.97181,11.46907,0.93048
+crop,Model 2 stage 2 (gamma GLM),65,0.7899,3.77827,40.0,5.05065
+crop,Baseline: national average share,65,,6.48689,29.23077,0.77774
+people,Model 2 stage 2 (gamma GLM),100,0.52376,3.88444,42.0,1.09379
+people,Baseline: national average share,100,0.0,4.61003,40.0,3.06836

@@ -1,0 +1,9 @@
+region,property,crop,people,total
+Gulf: TX-LA,0.666,0.834,0.347,0.633
+Gulf: MS-AL,0.604,0.345,0.39,0.568
+Florida,1.121,0.473,1.994,1.117
+Georgia,3.103,0.222,1.035,1.432
+Carolinas: SC-NC,13.111,5.539,4.767,11.318
+Mid-Atlantic: VA-NY,9.649,18.707,1.278,8.284
+New England,61.345,inf,5.231,47.315
+All coastal regions,1.26,0.769,0.839,1.199
