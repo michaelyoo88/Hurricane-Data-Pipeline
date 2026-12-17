@@ -1,0 +1,7 @@
+category,model,positives,base rate,ROC-AUC,PR-AUC,precision,recall,F1,predicted damaged,TP,FP,FN
+property,"Model 2 stage 1 (logistic, P > 0.5)",776,0.02957,0.93936,0.37683,0.4226,0.3518,0.38397,646,273,373,503
+property,Baseline: wind >= 17.5 m/s,776,0.02957,0.93951,0.37537,0.21479,0.74485,0.33343,2691,578,2113,198
+crop,"Model 2 stage 1 (logistic, P > 0.5)",65,0.00248,0.91335,0.1117,0.24074,0.2,0.21849,54,13,41,52
+crop,Baseline: wind >= 17.5 m/s,65,0.00248,0.9284,0.1223,0.01672,0.69231,0.03266,2691,45,2646,20
+people,"Model 2 stage 1 (logistic, P > 0.5)",100,0.00381,0.94075,0.10773,0.21739,0.15,0.17751,69,15,54,85
+people,Baseline: wind >= 17.5 m/s,100,0.00381,0.94343,0.11667,0.03047,0.82,0.05876,2691,82,2609,18

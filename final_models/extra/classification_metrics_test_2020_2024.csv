@@ -1,0 +1,10 @@
+category,model,test pairs,positives,base rate,ROC-AUC,PR-AUC,threshold,precision,recall,F1,accuracy,TP,FP,FN,TN
+property,Model 2 (stage-1 probability),26245,776,0.0296,0.9394,0.3768,0.5,0.4226,0.3518,0.384,0.9666,273.0,373.0,503.0,25096.0
+property,Model 1 (county history rate),26245,776,0.0296,0.7588,0.0832,0.0,0.0467,0.8879,0.0888,0.4612,689.0,14054.0,87.0,11415.0
+property,Model 2 (expected loss as score),26245,776,0.0296,0.9357,0.3397,,,,,,,,,
+crop,Model 2 (stage-1 probability),26245,65,0.0025,0.9153,0.1119,0.5,0.2407,0.2,0.2185,0.9965,13.0,41.0,52.0,26139.0
+crop,Model 1 (county history rate),26245,65,0.0025,0.5235,0.0025,0.0,0.0033,0.2308,0.0065,0.8263,15.0,4510.0,50.0,21670.0
+crop,Model 2 (expected loss as score),26245,65,0.0025,0.9324,0.1592,,,,,,,,,
+people,Model 2 (stage-1 probability),26245,100,0.0038,0.9408,0.1077,0.5,0.2174,0.15,0.1775,0.9947,15.0,54.0,85.0,26091.0
+people,Model 1 (county history rate),26245,100,0.0038,0.5712,0.0059,0.0,0.0072,0.29,0.014,0.8444,29.0,4012.0,71.0,22133.0
+people,Model 2 (expected loss as score),26245,100,0.0038,0.9529,0.1189,,,,,,,,,
