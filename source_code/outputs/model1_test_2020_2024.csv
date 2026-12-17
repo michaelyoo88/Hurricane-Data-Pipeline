@@ -1,0 +1,7 @@
+model,category,bias,Gini (county totals),bias <10k,bias 10-50k,bias 50-250k,bias 250k+
+Model 1,property,0.866,0.9321,0.7686,0.7289,0.56,1.296
+FEMA EAL x 5 (context),property,1.0292,0.9405,0.1655,0.5641,0.7444,1.6872
+Model 1,crop,1.5501,0.5883,1.8423,1.0647,3.4502,4.2019
+FEMA EAL x 5 (context),crop,0.9783,0.8536,0.2768,0.4986,3.7462,5.6414
+Model 1,people,1.3938,0.5807,0.1265,1.672,1.3062,1.3971
+FEMA EAL x 5 (context),people,1.2355,0.8897,0.3169,0.5934,1.1275,1.497

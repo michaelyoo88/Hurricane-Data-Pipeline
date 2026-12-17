@@ -1,0 +1,10 @@
+category,model,positives,ROC-AUC,PR-AUC,accuracy,precision,recall,F1,TP,FP,FN
+property,Model 2 stage 1 (P > 0.5),776,0.93936,0.37683,0.96662,0.4226,0.3518,0.38397,273,373,503
+property,Baseline: wind >= 17.5 m/s,776,0.93951,0.37537,0.91195,0.21479,0.74485,0.33343,578,2113,198
+property,Baseline: no damage anywhere,776,0.5,0.02957,0.97043,0.0,0.0,0.0,0,0,776
+crop,Model 2 stage 1 (P > 0.5),65,0.9153,0.11187,0.99646,0.24074,0.2,0.21849,13,41,52
+crop,Baseline: wind >= 17.5 m/s,65,0.9284,0.1223,0.89842,0.01672,0.69231,0.03266,45,2646,20
+crop,Baseline: no damage anywhere,65,0.5,0.00248,0.99752,0.0,0.0,0.0,0,0,65
+people,Model 2 stage 1 (P > 0.5),100,0.94075,0.10773,0.9947,0.21739,0.15,0.17751,15,54,85
+people,Baseline: wind >= 17.5 m/s,100,0.94343,0.11667,0.8999,0.03047,0.82,0.05876,82,2609,18
+people,Baseline: no damage anywhere,100,0.5,0.00381,0.99619,0.0,0.0,0.0,0,0,100

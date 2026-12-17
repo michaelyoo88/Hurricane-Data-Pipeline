@@ -3,3 +3,5 @@ source/
 clean/
 __pycache__/
 .DS_Store
+source
+source_code/data/
